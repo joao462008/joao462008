@@ -45,29 +45,6 @@
 
 ---
 
-### 📊 Estatísticas do GitHub
-
-<div align="center">
-  <!-- Card de Sequência (Streak) -->
-  <a href="https://github.com/joao462008">
-    <img height="175em" src="https://streak-stats.demolab.com?user=joao462008&theme=tokyonight&locale=pt_BR" alt="Sequência de contribuições de João" />
-  </a>
-  
-  <!-- Espelho alternativo do Readme Stats -->
-  <a href="https://github.com/joao462008">
-    <img height="175em" src="https://github-readme-stats-fast.vercel.app/api?username=joao462008&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" alt="Estatísticas do GitHub de João" />
-  </a>
-</div>
-
-<div align="center">
-  <!-- Linguagens mais usadas -->
-  <a href="https://github.com/joao462008">
-    <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=joao462008&layout=compact&langs_count=6&theme=tokyonight&locale=pt-br" alt="Linguagens mais usadas por João" />
-  </a>
-</div>
-
----
-
 ### 🚀 Projetos em Destaque
 
 | Projeto | Descrição | Tecnologias |
