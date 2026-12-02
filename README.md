@@ -57,5 +57,5 @@
 ---
 
 <div align="center">
-  <i>Feito com ❤️ por João Pedro</i>
+  <i>Feito por João Pedro</i>
 </div>
