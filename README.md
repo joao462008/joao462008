@@ -20,7 +20,7 @@
 ### 👨‍💻 Sobre mim
 
 - 🔭 Atualmente trabalho na prefeitura no setor de **Suporte Técnico** e curso **Engenharia de Software**
-- 🌱 Estou aprendendo **Estruturas de Dados (Matrizes)**, desenvolvimento **Mobile** e programação em **C**
+- 🌱 Estou aprendendo **Novas liguagens** e buscando melhorar na area
 
 ---
 
